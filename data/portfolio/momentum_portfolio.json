@@ -16,7 +16,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 15,
       "last_price": 531.1,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "ANANDRATHI",
@@ -29,7 +29,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 20,
       "last_price": 2480.0,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "ATHERENERG",
@@ -42,7 +42,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 13,
       "last_price": 2160.6,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "CPPLUS",
@@ -55,7 +55,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 7,
       "last_price": 4393.8,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "CUPID",
@@ -68,7 +68,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 1,
       "last_price": 405.35,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "DIACABS",
@@ -81,7 +81,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 10,
       "last_price": 397.9,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "GLAND",
@@ -94,7 +94,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 18,
       "last_price": 3362.1,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "GRWRHITECH",
@@ -107,7 +107,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 16,
       "last_price": 7134.0,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "KMEW",
@@ -120,7 +120,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 11,
       "last_price": 762.0,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "LAURUSLABS",
@@ -133,7 +133,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 3,
       "last_price": 2916.0,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "MBAPL",
@@ -146,7 +146,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 17,
       "last_price": 192.28,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "PAISALO",
@@ -159,7 +159,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 14,
       "last_price": 75.64,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "RUBICON",
@@ -172,7 +172,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 8,
       "last_price": 2098.7,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "SANSERA",
@@ -185,7 +185,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 6,
       "last_price": 5393.2,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "SGMART",
@@ -198,7 +198,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 19,
       "last_price": 802.15,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "SHILPAMED",
@@ -211,7 +211,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 5,
       "last_price": 955.25,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "SHREEJISPG",
@@ -224,7 +224,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 2,
       "last_price": 938.3,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "SKYGOLD",
@@ -237,7 +237,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 9,
       "last_price": 897.85,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     },
     {
       "symbol": "SONACOMS",
@@ -263,7 +263,7 @@
       "buy_date": "2026-12-01",
       "entry_rank": 4,
       "last_price": 2286.8,
-      "last_price_date": "2026-12-26"
+      "last_price_date": "2026-12-29"
     }
   ],
   "trades": [
@@ -1498,8 +1498,8 @@
   "nav_history": [
     {
       "Date": "2026-12-01",
-      "Portfolio_Value": 500000.0,
-      "Return_%": 0.0,
+      "Portfolio_Value": 474552.5,
+      "Return_%": -5.09,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1508,8 +1508,8 @@
     },
     {
       "Date": "2026-12-02",
-      "Portfolio_Value": 501105.14,
-      "Return_%": 0.22,
+      "Portfolio_Value": 475748.09,
+      "Return_%": -4.85,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1518,8 +1518,8 @@
     },
     {
       "Date": "2026-12-03",
-      "Portfolio_Value": 501454.63,
-      "Return_%": 0.29,
+      "Portfolio_Value": 475291.63,
+      "Return_%": -4.94,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1528,8 +1528,8 @@
     },
     {
       "Date": "2026-12-04",
-      "Portfolio_Value": 502456.54,
-      "Return_%": 0.49,
+      "Portfolio_Value": 476577.04,
+      "Return_%": -4.68,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1538,8 +1538,8 @@
     },
     {
       "Date": "2026-12-07",
-      "Portfolio_Value": 503021.53,
-      "Return_%": 0.6,
+      "Portfolio_Value": 476588.53,
+      "Return_%": -4.68,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1548,8 +1548,8 @@
     },
     {
       "Date": "2026-12-08",
-      "Portfolio_Value": 506796.05,
-      "Return_%": 1.36,
+      "Portfolio_Value": 480398.15,
+      "Return_%": -3.92,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1558,8 +1558,8 @@
     },
     {
       "Date": "2026-12-09",
-      "Portfolio_Value": 509355.17,
-      "Return_%": 1.87,
+      "Portfolio_Value": 482792.57,
+      "Return_%": -3.44,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1568,8 +1568,8 @@
     },
     {
       "Date": "2026-12-10",
-      "Portfolio_Value": 508236.25,
-      "Return_%": 1.65,
+      "Portfolio_Value": 481935.56,
+      "Return_%": -3.61,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1578,8 +1578,8 @@
     },
     {
       "Date": "2026-12-11",
-      "Portfolio_Value": 505253.33,
-      "Return_%": 1.05,
+      "Portfolio_Value": 478723.13,
+      "Return_%": -4.26,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1588,8 +1588,8 @@
     },
     {
       "Date": "2026-12-14",
-      "Portfolio_Value": 503158.24,
-      "Return_%": 0.63,
+      "Portfolio_Value": 476698.24,
+      "Return_%": -4.66,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1598,8 +1598,8 @@
     },
     {
       "Date": "2026-12-15",
-      "Portfolio_Value": 508530.6,
-      "Return_%": 1.71,
+      "Portfolio_Value": 481557.6,
+      "Return_%": -3.69,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1608,8 +1608,8 @@
     },
     {
       "Date": "2026-12-16",
-      "Portfolio_Value": 504533.19,
-      "Return_%": 0.91,
+      "Portfolio_Value": 478046.19,
+      "Return_%": -4.39,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1618,8 +1618,8 @@
     },
     {
       "Date": "2026-12-17",
-      "Portfolio_Value": 512313.76,
-      "Return_%": 2.46,
+      "Portfolio_Value": 485178.76,
+      "Return_%": -2.96,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1628,8 +1628,8 @@
     },
     {
       "Date": "2026-12-18",
-      "Portfolio_Value": 517309.21,
-      "Return_%": 3.46,
+      "Portfolio_Value": 490735.81,
+      "Return_%": -1.85,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1638,8 +1638,8 @@
     },
     {
       "Date": "2026-12-21",
-      "Portfolio_Value": 513008.39,
-      "Return_%": 2.6,
+      "Portfolio_Value": 486413.39,
+      "Return_%": -2.72,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1648,8 +1648,8 @@
     },
     {
       "Date": "2026-12-22",
-      "Portfolio_Value": 505388.65,
-      "Return_%": 1.08,
+      "Portfolio_Value": 479308.0,
+      "Return_%": -4.14,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1658,8 +1658,8 @@
     },
     {
       "Date": "2026-12-23",
-      "Portfolio_Value": 512676.71,
-      "Return_%": 2.54,
+      "Portfolio_Value": 486249.11,
+      "Return_%": -2.75,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1668,8 +1668,18 @@
     },
     {
       "Date": "2026-12-24",
-      "Portfolio_Value": 515355.49,
-      "Return_%": 3.07,
+      "Portfolio_Value": 489058.84,
+      "Return_%": -2.19,
+      "Cash": 250.68,
+      "Names": 20,
+      "Benchmark_Symbol": "^CRSLDX",
+      "Benchmark_Value": 487942.7,
+      "Benchmark_Return_%": -2.41
+    },
+    {
+      "Date": "2026-12-28",
+      "Portfolio_Value": 489058.84,
+      "Return_%": -2.19,
       "Cash": 250.68,
       "Names": 20,
       "Benchmark_Symbol": "^CRSLDX",
@@ -1679,8 +1689,8 @@
   ],
   "last_rebalance": "2026-12-01",
   "last_rebalance_month": "2026-12",
-  "last_refresh": "2026-12-26",
-  "last_mark_date": "2026-12-26",
+  "last_refresh": "2026-12-29",
+  "last_mark_date": "2026-12-29",
   "regime_enabled": false,
   "regime": {}
 }
